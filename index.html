@@ -93,13 +93,13 @@
         <div class="panel">
             <h3 style="margin-top: 0; color: #38bdf8; font-size: 15px; margin-bottom: 8px;">Select Category</h3>
             <div class="ticket-type-selector">
-                <div class="type-card active" id="normalCard" onclick="selectTicketType('Normal', 149)">
+                <div class="type-card active" id="normalCard" onclick="selectTicketType('Normal', 40)">
                     <h4>Normal</h4>
                     <div class="price">₹149</div>
                 </div>
-                <div class="type-card" id="vipCard" onclick="selectTicketType('VIP', 499)">
+                <div class="type-card" id="vipCard" onclick="selectTicketType('VIP', 149)">
                     <h4>VIP</h4>
-                    <div class="price">₹499</div>
+                    <div class="price">₹149</div>
                 </div>
             </div>
 
@@ -135,8 +135,8 @@
             
             <div style="background: rgba(255,255,255,0.08); padding: 8px; border-radius: 6px; margin: 8px 0; font-size: 12px;">
                 <strong>🚀 Kerala Jackpot Booking Available!</strong><br>
-                • Normal Ticket Price:- ₹149/-<br>
-                • VIP Ticket Price:- ₹499/-
+                • Normal Ticket Price:- ₹40/-<br>
+                • VIP Ticket Price:- ₹149/-
             </div>
 
             <h4 style="color: #60a5fa; margin-bottom: 4px; text-align: center; font-size: 13px;">🏆 WINNING PRIZES 🏆</h4>
@@ -154,7 +154,7 @@
             </table>
 
             <div style="text-align: center; margin-top: 10px; font-size: 12px; color: #34d399; font-weight: bold;">
-                Helpline Number: 7808410288
+                Helpline Number: 7549131907
             </div>
         </div>
     </div>
@@ -187,11 +187,11 @@
             if(type === 'Normal') {
                 document.getElementById('normalCard').classList.add('active');
                 document.getElementById('vipCard').classList.remove('active');
-                document.getElementById('selectedCategoryTitle').innerText = "NORMAL TICKET (₹149)";
+                document.getElementById('selectedCategoryTitle').innerText = "NORMAL TICKET (₹40)";
             } else {
                 document.getElementById('vipCard').classList.add('active');
                 document.getElementById('normalCard').classList.remove('active');
-                document.getElementById('selectedCategoryTitle').innerText = "VIP TICKET (₹499)";
+                document.getElementById('selectedCategoryTitle').innerText = "VIP TICKET (₹149)";
             }
             generateAllTickets();
         }
@@ -241,7 +241,7 @@
                 alert("Kam se kam ek ticket select karein!");
                 return;
             }
-            const phoneNumber = "917808410288";
+            const phoneNumber = "917549131907";
             const totalAmount = selectedTickets.length * currentPrice;
             const message = `Hello, maine ${currentType} Ticket category se ${selectedTickets.length} tickets select kiye hain.\n\nTicket Numbers: ${selectedTickets.join(', ')}\nTotal Amount: ₹${totalAmount}`;
             const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
